@@ -1,0 +1,1 @@
+Stimuli for McPhedran et al., "Fighting Deepfake Misinformation in Singapore: A Randomized Controlled Field Trial" (Behavioral Science & Policy, in press). All deepfake images, videos and audio are AI-generated research materials. Download them from Releases → v1.0.0
